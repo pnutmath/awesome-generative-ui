@@ -61,7 +61,6 @@ Projects are excluded if they are:
 - [Cofounder](https://github.com/nraiden/cofounder) - Full-stack app generator with a generative UI angle, covering interface generation alongside broader product scaffolding.
 - [gemini-chatbot](https://github.com/vercel-labs/gemini-chatbot) - Vercel Labs template showing dynamic chat and generative UI patterns using Gemini and the AI SDK.
 - [gen-ui-python](https://github.com/bracesproul/gen-ui-python) - Python-backed generative UI example useful for teams building with LangChain Python.
-- [ai-sdk-preview-rsc-genui](https://github.com/vercel-labs/ai-sdk-preview-rsc-genui) - Reference implementation of generative UI with React Server Components and `streamUI`; development is paused but the pattern remains instructive.
 - [gen-ui](https://github.com/bracesproul/gen-ui) - LangChain.js and Next.js template for building a generative UI application with prebuilt UI features.
 
 ## Research and Experimental Projects
@@ -71,11 +70,11 @@ Projects are excluded if they are:
 ## Public Working Models
 
 - [Google Search AI Mode](https://blog.google/products/search/gemini-3-search-ai-mode) - Search uses Gemini to generate dynamic visual layouts, interactive tools, and simulations tailored to the query.
-- [Gemini app generative interfaces](https://blog.google/products/gemini/gemini-3-gemini-app/) - Google's first generative interfaces inside the Gemini app, including visual layouts and dynamic views.
+- [Gemini app generative interfaces](https://blog.google/products/gemini/gemini-3-gemini-app/) - First generative interfaces inside the Gemini app, including visual layouts and dynamic views.
 - [Bolt.new](https://bolt.new/) - StackBlitz product for prompt-to-app generation with live preview and rapid iteration in the browser.
 - [Lovable](https://lovable.dev/) - Prompt-to-app builder focused on turning product ideas into deployable web applications.
 - [Figma Make](https://www.figma.com/blog/introducing-figma-make/) - Figma's prompt-to-interface product with generative UI as its core interaction model.
-- [v0](https://vercel.com/blog/announcing-v0-generative-ui) - One of the clearest public examples of generative UI as a product category, framed around prompt-to-interface generation.
+- [v0](https://vercel.com/blog/introducing-the-new-v0) - Vercel's production-oriented prompt-to-app product and one of the clearest public examples of generative UI as a product category.
 
 ## Contributing
 
