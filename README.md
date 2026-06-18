@@ -74,6 +74,7 @@ Projects are excluded if they are:
 - [Bolt.new](https://bolt.new/) - StackBlitz product for prompt-to-app generation with live preview and rapid iteration in the browser.
 - [Lovable](https://lovable.dev/) - Prompt-to-app builder focused on turning product ideas into deployable web applications.
 - [Figma Make](https://www.figma.com/blog/introducing-figma-make/) - Figma's prompt-to-interface product with generative UI as its core interaction model.
+- [Roblox GUI Maker](https://robloxguimaker.dev/) - Prompt-to-Roblox Studio interface planner for ScreenGui layouts, HUDs, menus, and Lua UI starter code.
 - [v0](https://vercel.com/blog/introducing-the-new-v0) - Vercel's production-oriented prompt-to-app product and one of the clearest public examples of generative UI as a product category.
 
 ## Contributing
