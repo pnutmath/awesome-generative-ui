@@ -75,6 +75,7 @@ Projects are excluded if they are:
 - [Lovable](https://lovable.dev/) - Prompt-to-app builder focused on turning product ideas into deployable web applications.
 - [Figma Make](https://www.figma.com/blog/introducing-figma-make/) - Figma's prompt-to-interface product with generative UI as its core interaction model.
 - [v0](https://vercel.com/blog/introducing-the-new-v0) - Vercel's production-oriented prompt-to-app product and one of the clearest public examples of generative UI as a product category.
+- [Kite](https://kite.new/) - Collaborative design canvas where AI agents connect over a hosted MCP server and generate interfaces as editable layers (frames, text, components, auto layout) that a team keeps editing, with frames exportable as HTML, React, or Tailwind.
 
 ## Contributing
 
