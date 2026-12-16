@@ -45,23 +45,28 @@ Projects are excluded if they are:
 
 ## Libraries and Frameworks
 
-- [CopilotKit](https://github.com/CopilotKit/CopilotKit) - Framework for building agent-native applications with generative UI, shared state, and human-in-the-loop workflows.
+- [CopilotKit](https://github.com/CopilotKit/CopilotKit) - Open-source stack for putting agents in front of users, with generative UI, shared state, and human-in-the-loop for React, Angular, Vue, React Native, Slack, and Microsoft Teams.
 - [Vercel AI SDK](https://github.com/vercel/ai) - General AI app toolkit and one of the core building blocks behind many generative UI implementations.
-- [AG-UI Protocol](https://github.com/ag-ui-protocol/ag-ui) - Open protocol for bringing agents into frontend applications, including structured messages and generative UI primitives.
-- [tambo](https://github.com/tambo-ai/tambo) - React SDK focused explicitly on generative UI, where the AI decides which components to render and how to configure them.
-- [assistant-ui](https://github.com/assistant-ui/assistant-ui) - React library for AI chat with structured outputs, tool rendering, approvals, and composable AI interfaces.
+- [json-render](https://github.com/vercel-labs/json-render) - Vercel Labs framework that renders AI-generated JSON specs constrained to a catalog of components and actions you define, for React, Vue, Svelte, Solid, and React Native.
+- [A2UI](https://github.com/a2ui-project/a2ui) - Streaming protocol and renderers that let agents describe interfaces as data, drawn with native components in React, Angular, Lit, Flutter, SwiftUI, and Jetpack Compose.
+- [AG-UI Protocol](https://github.com/ag-ui-protocol/ag-ui) - Open event-based protocol, now at 1.0, for connecting agents to frontend applications with streaming messages, shared state, and tool calls.
+- [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) - Official Model Context Protocol extension for interactive UIs that MCP tools render inline in Claude, ChatGPT, and other compatible clients.
+- [mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) - SDK for serving interactive UI over MCP, whose patterns directly influenced the MCP Apps specification.
+- [Skybridge](https://github.com/alpic-ai/skybridge) - Full-stack React and TypeScript framework for building type-safe MCP Apps, with a local emulator and hot reload.
 - [OpenUI](https://github.com/thesysdev/openui) - Open standard for generative UI centered on agentic interface rendering.
-- [Hashbrown](https://github.com/liveloveapp/hashbrown) - Framework for building agents that run in the browser, with support for Angular and React.
-- [react-native-gen-ui](https://github.com/zerodays/react-native-gen-ui) - React Native library for function-calling-driven UI rendering and streaming chat experiences on mobile.
-- [mdocui](https://github.com/mdocui/mdocui) - Markdown-plus-tag streaming UI library for LLM output, aimed at mixing prose and interactive components in one response stream.
+- [tambo](https://github.com/tambo-ai/tambo) - Self-hostable generative UI toolkit for React, where the AI decides which of your components to render and how to configure them. The hosted Tambo Cloud service shut down in October 2026.
+- [assistant-ui](https://github.com/assistant-ui/assistant-ui) - React library for AI chat with structured outputs, tool rendering, approvals, and composable AI interfaces.
+- [Hashbrown](https://github.com/liveloveapp/hashbrown) - Headless TypeScript framework for agents that run in the browser and render your own React or Angular components.
+- [Prefab](https://github.com/PrefectHQ/prefab) - Python UI framework from Prefect for declaring interfaces ahead of time or having agents generate them on the fly, rendered through a bundled React renderer.
+- [AGenUI](https://github.com/AGenUI/AGenUI) - A2UI SDK for native, streaming generative UI on iOS, Android, and HarmonyOS.
+- [mdocUI](https://github.com/mdocui/mdocui) - Streaming generative UI library that uses Markdoc tags to mix prose and interactive components in one LLM response.
 
 ## Reference Apps and Open-Source Products
 
-- [Morphic](https://github.com/miurla/morphic) - AI-powered search engine with generative UI and a strong open-source implementation for adaptive search experiences.
-- [Cofounder](https://github.com/nraiden/cofounder) - Full-stack app generator with a generative UI angle, covering interface generation alongside broader product scaffolding.
+- [Morphic](https://github.com/miurla/morphic) - AI-powered search engine whose answers render inline components live from a streamed JSON spec.
+- [Open Intelligent UI (CopilotKit)](https://github.com/CopilotKit/OpenIntelligentUI) - Chat app where the agent chooses between plain text, a native component, or a custom interactive UI for each answer.
+- [Open Intelligent UI (Thesys)](https://github.com/thesysdev/open-intelligent-ui) - Open-source recreation of ChatGPT's Intelligent UI built on OpenUI, with streamed maps, charts, and working tools.
 - [gemini-chatbot](https://github.com/vercel-labs/gemini-chatbot) - Vercel Labs template showing dynamic chat and generative UI patterns using Gemini and the AI SDK.
-- [gen-ui-python](https://github.com/bracesproul/gen-ui-python) - Python-backed generative UI example useful for teams building with LangChain Python.
-- [gen-ui](https://github.com/bracesproul/gen-ui) - LangChain.js and Next.js template for building a generative UI application with prebuilt UI features.
 
 ## Research and Experimental Projects
 
@@ -69,12 +74,15 @@ Projects are excluded if they are:
 
 ## Public Working Models
 
-- [Google Search AI Mode](https://blog.google/products/search/gemini-3-search-ai-mode) - Search uses Gemini to generate dynamic visual layouts, interactive tools, and simulations tailored to the query.
-- [Gemini app generative interfaces](https://blog.google/products/gemini/gemini-3-gemini-app/) - First generative interfaces inside the Gemini app, including visual layouts and dynamic views.
+- [Google Search AI Mode](https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode/) - Search uses Gemini to generate dynamic visual layouts, interactive tools, and simulations tailored to the query.
+- [Gemini app generative interfaces](https://blog.google/products-and-platforms/products/gemini/gemini-3-gemini-app/) - First generative interfaces inside the Gemini app, including visual layouts and dynamic views.
+- [ChatGPT Intelligent UI](https://openai.com/index/gpt-6-for-everyone/) - ChatGPT answers that mix text with charts, forms, buttons, and interactive tools, streamed from a library of native components.
+- [Claude inline visuals](https://claude.com/blog/claude-builds-visuals) - Custom charts, diagrams, and other visualizations that Claude builds in its replies and adjusts as the conversation develops.
+- [Google Stitch](https://stitch.google.com/) - Google design tool that generates UIs for mobile and web applications.
 - [Bolt.new](https://bolt.new/) - StackBlitz product for prompt-to-app generation with live preview and rapid iteration in the browser.
 - [Lovable](https://lovable.dev/) - Prompt-to-app builder focused on turning product ideas into deployable web applications.
-- [Figma Make](https://www.figma.com/blog/introducing-figma-make/) - Figma's prompt-to-interface product with generative UI as its core interaction model.
-- [v0](https://vercel.com/blog/introducing-the-new-v0) - Vercel's production-oriented prompt-to-app product and one of the clearest public examples of generative UI as a product category.
+- [Figma Make](https://www.figma.com/make/) - Figma's prompt-to-interface product with generative UI as its core interaction model.
+- [v0](https://v0.app/) - Vercel's production-oriented prompt-to-app product and one of the clearest public examples of generative UI as a product category.
 - [Kite](https://kite.new/) - Collaborative design canvas where AI agents connect over a hosted MCP server and generate interfaces as editable layers (frames, text, components, auto layout) that a team keeps editing, with frames exportable as HTML, React, or Tailwind.
 
 ## Contributing
