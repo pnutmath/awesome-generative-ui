@@ -47,26 +47,26 @@ Projects are excluded if they are:
 
 - [CopilotKit](https://github.com/CopilotKit/CopilotKit) - Open-source stack for putting agents in front of users, with generative UI, shared state, and human-in-the-loop for React, Angular, Vue, React Native, Slack, and Microsoft Teams.
 - [Vercel AI SDK](https://github.com/vercel/ai) - General AI app toolkit and one of the core building blocks behind many generative UI implementations.
+- [OpenUI](https://github.com/thesysdev/openui) - Open standard for generative UI centered on agentic interface rendering.
+- [AG-UI Protocol](https://github.com/ag-ui-protocol/ag-ui) - Open event-based protocol, now at 1.0, for connecting agents to frontend applications with streaming messages, shared state, and tool calls.
 - [json-render](https://github.com/vercel-labs/json-render) - Vercel Labs framework that renders AI-generated JSON specs constrained to a catalog of components and actions you define, for React, Vue, Svelte, Solid, and React Native.
 - [A2UI](https://github.com/a2ui-project/a2ui) - Streaming protocol and renderers that let agents describe interfaces as data, drawn with native components in React, Angular, Lit, Flutter, SwiftUI, and Jetpack Compose.
-- [AG-UI Protocol](https://github.com/ag-ui-protocol/ag-ui) - Open event-based protocol, now at 1.0, for connecting agents to frontend applications with streaming messages, shared state, and tool calls.
-- [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) - Official Model Context Protocol extension for interactive UIs that MCP tools render inline in Claude, ChatGPT, and other compatible clients.
-- [mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) - SDK for serving interactive UI over MCP, whose patterns directly influenced the MCP Apps specification.
-- [Skybridge](https://github.com/alpic-ai/skybridge) - Full-stack React and TypeScript framework for building type-safe MCP Apps, with a local emulator and hot reload.
-- [OpenUI](https://github.com/thesysdev/openui) - Open standard for generative UI centered on agentic interface rendering.
-- [tambo](https://github.com/tambo-ai/tambo) - Self-hostable generative UI toolkit for React, where the AI decides which of your components to render and how to configure them. The hosted Tambo Cloud service shut down in October 2026.
 - [assistant-ui](https://github.com/assistant-ui/assistant-ui) - React library for AI chat with structured outputs, tool rendering, approvals, and composable AI interfaces.
-- [Hashbrown](https://github.com/liveloveapp/hashbrown) - Headless TypeScript framework for agents that run in the browser and render your own React or Angular components.
-- [Prefab](https://github.com/PrefectHQ/prefab) - Python UI framework from Prefect for declaring interfaces ahead of time or having agents generate them on the fly, rendered through a bundled React renderer.
+- [tambo](https://github.com/tambo-ai/tambo) - Self-hostable generative UI toolkit for React, where the AI decides which of your components to render and how to configure them. The hosted Tambo Cloud service shut down in October 2026.
+- [mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) - SDK for serving interactive UI over MCP, whose patterns directly influenced the MCP Apps specification.
+- [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) - Official Model Context Protocol extension for interactive UIs that MCP tools render inline in Claude, ChatGPT, and other compatible clients.
+- [Skybridge](https://github.com/alpic-ai/skybridge) - Full-stack React and TypeScript framework for building type-safe MCP Apps, with a local emulator and hot reload.
 - [AGenUI](https://github.com/AGenUI/AGenUI) - A2UI SDK for native, streaming generative UI on iOS, Android, and HarmonyOS.
+- [Prefab](https://github.com/PrefectHQ/prefab) - Python UI framework from Prefect for declaring interfaces ahead of time or having agents generate them on the fly, rendered through a bundled React renderer.
+- [Hashbrown](https://github.com/liveloveapp/hashbrown) - Headless TypeScript framework for agents that run in the browser and render your own React or Angular components.
 - [mdocUI](https://github.com/mdocui/mdocui) - Streaming generative UI library that uses Markdoc tags to mix prose and interactive components in one LLM response.
 
 ## Reference Apps and Open-Source Products
 
 - [Morphic](https://github.com/miurla/morphic) - AI-powered search engine whose answers render inline components live from a streamed JSON spec.
 - [Open Intelligent UI (CopilotKit)](https://github.com/CopilotKit/OpenIntelligentUI) - Chat app where the agent chooses between plain text, a native component, or a custom interactive UI for each answer.
-- [Open Intelligent UI (Thesys)](https://github.com/thesysdev/open-intelligent-ui) - Open-source recreation of ChatGPT's Intelligent UI built on OpenUI, with streamed maps, charts, and working tools.
 - [gemini-chatbot](https://github.com/vercel-labs/gemini-chatbot) - Vercel Labs template showing dynamic chat and generative UI patterns using Gemini and the AI SDK.
+- [Open Intelligent UI (Thesys)](https://github.com/thesysdev/open-intelligent-ui) - Open-source recreation of ChatGPT's Intelligent UI built on OpenUI, with streamed maps, charts, and working tools.
 
 ## Research and Experimental Projects
 
